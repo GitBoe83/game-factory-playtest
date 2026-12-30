@@ -1,10 +1,10 @@
 # Geodecoder playtest
 
-A test build of the game Geodecoder, version 0.35.1 (abb3d76). The game files are encrypted: the page asks for a password.
+A test build of the game Geodecoder, version 0.35.1 (c7f86e1). The game files are encrypted: the page asks for a password.
 
-- The game sends nothing. Progress, play counts and feedback stay in the browser on the device.
-- A tester gives feedback by hand: the button "Copy" in the feedback form puts the report on the clipboard. Please put no names in it.
-- The storyboard of ideas is in `storyboard/`, behind the same password. Votes stay in the browser until the tester copies them.
+- The game sends nothing by itself. Progress, play counts and feedback stay in the browser on the device until the tester sends them.
+- "Send" in the feedback form opens a form of Tally and gives it the answers, the play counts and the last nickname. "Submit" there sends them to the maker. Please give no full names.
+- The storyboard of ideas is in `storyboard/`, behind the same password. Votes stay in the browser until the tester sends them.
 - The eye tracking is a part of the test. The camera is off until the tester starts it, and the browser asks first. The picture stays on the device. It is not saved and not sent.
 
 All rights reserved by the owner of this account. No licence is granted.
