@@ -1,6 +1,6 @@
 # Coralesce playtest
 
-A test build of the game Coralesce, version 0.3.0 (7baffec). The game file is encrypted: the page asks for a password.
+A test build of the game Coralesce, version 0.3.0 (a3667ae). The game file is encrypted: the page asks for a password.
 
 - The game sends nothing. A tester gives feedback by hand: "Copy report" in the feedback form puts it on the clipboard. Please put no names in it.
 - The storyboard of ideas is in `storyboard/`, behind the same password. Votes stay in the browser until the tester copies them.
