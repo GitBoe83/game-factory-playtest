@@ -1,6 +1,6 @@
 # Geodecoder playtest
 
-A test build of the game Geodecoder, version 0.35.1 (c7f86e1). The game files are encrypted: the page asks for a password.
+A test build of the game Geodecoder, version 0.36.0 (4b9a0be). The game files are encrypted: the page asks for a password.
 
 - The game sends nothing by itself. Progress, play counts and feedback stay in the browser on the device until the tester sends them.
 - "Send" in the feedback form opens a form of Tally and gives it the answers, the play counts and the last nickname. "Submit" there sends them to the maker. Please give no full names.
