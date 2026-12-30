@@ -4,6 +4,7 @@ Test builds of the games, side by side. Every page asks for a password, and the 
 
 - `geodecoder/`: Geodecoder
 - `explodigoo/`: Explodigoo
+- `zapyard/`: Zapyard
 
 **Copyright (c) 2026. All rights reserved by the owner of this account. No licence is granted.** You may not copy, change, publish or share the games or any part of them.
 
