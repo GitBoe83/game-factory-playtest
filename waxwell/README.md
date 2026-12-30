@@ -1,9 +1,9 @@
 # Waxwell playtest
 
-A test build of the game Waxwell, version 0.4.0 (a3667ae). The game file is encrypted: the page asks for a password.
+A test build of the game Waxwell, version 0.4.0 (4e8867c). The game file is encrypted: the page asks for a password.
 
-- The game sends nothing. A tester gives feedback by hand: "Copy report" in the feedback form puts it on the clipboard. Please put no names in it.
-- The storyboard of ideas is in `storyboard/`, behind the same password. Votes stay in the browser until the tester copies them.
+- The game sends nothing by itself. A tester who taps "Send" in the feedback form, and then "Submit", sends the answers, the counts of the game and a nickname to the maker. Please give no full names.
+- The storyboard of ideas is in `storyboard/`, behind the same password. Votes stay in the browser until the tester sends them.
 
 **Copyright (c) 2026. All rights reserved by the owner of this account. No licence is granted.** You may not copy, change, publish or share the game or any part of it.
 

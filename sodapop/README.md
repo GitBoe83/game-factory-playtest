@@ -1,8 +1,8 @@
 # Sodapop playtest
 
-A test build of the game Sodapop, version 0.1.0 (a3667ae). The game file is encrypted: the page asks for a password.
+A test build of the game Sodapop, version 0.1.0 (4e8867c). The game file is encrypted: the page asks for a password.
 
-- The game sends nothing.
+- The game sends nothing by itself. A tester who taps "Send" in the feedback form, and then "Submit", sends the answers, the counts of the game and a nickname to the maker. Please give no full names.
 
 **Copyright (c) 2026. All rights reserved by the owner of this account. No licence is granted.** You may not copy, change, publish or share the game or any part of it.
 
