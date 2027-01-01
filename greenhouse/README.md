@@ -1,6 +1,6 @@
 # Crossbloom playtest
 
-A test build of the game Crossbloom, version 0.4.0 (f057f44). The game file is encrypted: the page asks for a password.
+A test build of the game Crossbloom, version 0.4.1 (fba5a87). The game file is encrypted: the page asks for a password.
 
 - The game sends nothing by itself. "Send" in the feedback form opens a form of Tally and gives it the answers, the counts of the game and the last nickname. "Submit" there sends them to the maker. Please give no full names.
 - The storyboard of ideas is in `storyboard/`, behind the same password. Votes stay in the browser until the tester sends them.
