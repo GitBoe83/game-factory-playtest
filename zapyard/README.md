@@ -1,6 +1,6 @@
 # Zapyard playtest
 
-A test build of the game Zapyard, version 0.2.2 (8b5b74f). The game file is encrypted: the page asks for a password.
+A test build of the game Zapyard, version 0.3.1 (04c9d52). The game file is encrypted: the page asks for a password.
 
 - The game sends nothing by itself. "Send" in the feedback form opens a form of Tally and gives it the answers, the counts of the game and the last nickname. "Submit" there sends them to the maker. Please give no full names.
 - The storyboard of ideas is in `storyboard/`, behind the same password. Votes stay in the browser until the tester sends them.
